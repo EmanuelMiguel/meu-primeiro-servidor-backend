@@ -16,13 +16,13 @@ const sequelize = new Sequelize(
   }
 );
 
-async () => {
+(async () => {
   try {
     await sequelize.authenticate(); // Agora está dentro de uma função async
     console.log("Conexão estabelecida com sucesso.");
   } catch (error) {
     console.error("Não foi possível conectar ao banco de dados:", error);
   }
-};
+})();
 
 module.exports = { Sequelize, sequelize };
